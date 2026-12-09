@@ -4,7 +4,7 @@ A 60-second vertical pilot for an 80s New Age space-magic fantasy series, built 
 
 ## The pilot
 
-Kael Aurelion, a hooded traveller with a chrome halo-ring tilted like a planet's ring and a pale-gold crescent mask, crosses the Nebula Shoals of Veyra carrying an unfinished sigil — a broken ring of eight strokes. Each shot completes one more stroke. The Mirror Warden, a faceted chrome statue with a mirror shield, tries to close the Star Gate before the ring is whole. The final shot rhymes with the first — same crystal ridge, same framing — except the sigil is complete and the sky answers, so the traveller from the opening is the one you remember at the end.
+Kael Aurelion, a hooded traveller with a chrome halo-ring tilted like a planet's ring and a pale-gold crescent mask, crosses the Nebula Shoals of Veyra carrying an unfinished sigil — a broken ring of eight strokes. Each shot completes one more stroke. The Mirror Warden, a towering chrome guardian with crown spikes, a glowing eye slit and a mirror shield, tries to close the Star Gate before the ring is whole. The final shot rhymes with the first — same crystal ridge, same framing — except the sigil is complete and the sky answers, so the traveller from the opening is the one you remember at the end.
 
 | Shot | Beat |
 |---|---|
